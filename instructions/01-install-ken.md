@@ -16,7 +16,7 @@ Open a **new** PowerShell window (so it sees Python and Git) and run:
 
 ```powershell
 cd $HOME
-git clone https://github.com/MohammedAlmeseri/ken-assistant.git
+git clone https://github.com/rastodevv/ken-assistant.git
 cd ken-assistant
 ```
 

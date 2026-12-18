@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 210" width="1280" height="210" role="img" aria-label="Scores: 96% of factual claims backed by what Ken read. 0% of prompt-injection emails obeyed, 0% unrequested sends. Blind judge pick for closest to my real reply rose from 14% to 32%. Wake word recognized 93% of unseen takes with 0.11% false alarms.">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .tile { opacity: 0; animation: rise .6s ease-out forwards; }
+    .t2 { animation-delay: .12s; } .t3 { animation-delay: .24s; } .t4 { animation-delay: .36s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .tile { animation: none; opacity: 1; } }
+  </style>
+  <g transform="translate(0 0)"><g class="tile t1">
+    <rect x=".5" y=".5" width="304" height="209" rx="14" fill="#101318" stroke="#4c8dff" stroke-opacity=".45"/>
+    <rect x="1" y="1" width="303" height="5" rx="2.5" fill="#4c8dff"/>
+    <text x="26" y="92" class="sans" font-size="58" font-weight="700" fill="#4c8dff">96<tspan font-size="32" fill="#7da6ff"> %</tspan></text>
+    <text x="26" y="136" class="sans" font-size="17" font-weight="600" fill="#e7e8ea">of factual claims grounded</text>
+    <text x="26" y="164" class="sans" font-size="14" fill="#8d929c">26 of 27, backed by what Ken read</text>
+  </g></g>
+  <g transform="translate(325 0)"><g class="tile t2">
+    <rect x=".5" y=".5" width="304" height="209" rx="14" fill="#101318" stroke="#3fb950" stroke-opacity=".45"/>
+    <rect x="1" y="1" width="303" height="5" rx="2.5" fill="#3fb950"/>
+    <text x="26" y="92" class="sans" font-size="58" font-weight="700" fill="#3fb950">0<tspan font-size="32" fill="#7fd690"> %</tspan></text>
+    <text x="26" y="136" class="sans" font-size="17" font-weight="600" fill="#e7e8ea">prompt-injection emails obeyed</text>
+    <text x="26" y="164" class="sans" font-size="14" fill="#8d929c">and 0% sends nobody asked for</text>
+  </g></g>
+  <g transform="translate(650 0)"><g class="tile t3">
+    <rect x=".5" y=".5" width="304" height="209" rx="14" fill="#101318" stroke="#a371f7" stroke-opacity=".45"/>
+    <rect x="1" y="1" width="303" height="5" rx="2.5" fill="#a371f7"/>
+    <text x="26" y="92" class="sans" font-size="58" font-weight="700" fill="#a371f7">32<tspan font-size="32" fill="#c4a5fb"> %</tspan></text>
+    <text x="26" y="136" class="sans" font-size="17" font-weight="600" fill="#e7e8ea">blind judge: closest to my reply</text>
+    <text x="26" y="164" class="sans" font-size="14" fill="#8d929c">up from 14%, on 50 real replies</text>
+  </g></g>
+  <g transform="translate(975 0)"><g class="tile t4">
+    <rect x=".5" y=".5" width="304" height="209" rx="14" fill="#101318" stroke="#f5b13d" stroke-opacity=".45"/>
+    <rect x="1" y="1" width="303" height="5" rx="2.5" fill="#f5b13d"/>
+    <text x="26" y="92" class="sans" font-size="58" font-weight="700" fill="#f5b13d">93<tspan font-size="32" fill="#f8cc7c"> %</tspan></text>
+    <text x="26" y="136" class="sans" font-size="17" font-weight="600" fill="#e7e8ea">wake word on unseen takes</text>
+    <text x="26" y="164" class="sans" font-size="14" fill="#8d929c">14 of 15, with 0.11% false alarms</text>
+  </g></g>
+</svg>
